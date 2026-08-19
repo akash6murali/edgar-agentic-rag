@@ -1,0 +1,6 @@
+pandas>=2.0.0
+psycopg2-binary>=2.9.9
+edgartools>=2.0.0
+sentence-transformers>=2.7.0
+tiktoken>=0.7.0
+python-dotenv>=1.0.0
