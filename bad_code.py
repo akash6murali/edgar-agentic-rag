@@ -1,5 +1,4 @@
 # bad_code.py
-import os
 
 def get_user(user_id):
     db.query(f"SELECT * FROM users WHERE id = {user_id}")  # sql injection
